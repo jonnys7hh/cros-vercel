@@ -1,0 +1,7 @@
+name = "Cors-nywhere_CFW"
+main = "index.js"
+compatibility_date = "2025-11-25"
+compatibility_flags = ["nodejs_compat"]
+
+# Optional: enable logs, debugging, and local testing
+workers_dev = true

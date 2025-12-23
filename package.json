@@ -1,0 +1,17 @@
+{
+  "name": "cors-worker",
+  "version": "1.0.0",
+  "description": "A CORS proxy running on Cloudflare Workers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\"",
+    "format": "prettier --write \"**/*.{js,css,json,md}\"",
+    "prepare": "husky"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "husky": "^9.0.0",
+    "prettier": "^3.3.3"
+  }
+}
